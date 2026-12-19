@@ -1,63 +1,5 @@
 [
  {
-  "generated_at": "2026-11-01T13:58:21.913644+00:00",
-  "level": 4,
-  "trend": "flat",
-  "kept": 82,
-  "new_raw": 23,
-  "treg_cost_micro": 1290,
-  "treg_calls": 9,
-  "treg_errors": 0,
-  "model": "gemini-flash-latest",
-  "tools": [
-   {
-    "tool": "crawl4ai.google.serp.news",
-    "status": 200,
-    "cost_micro": 150
-   },
-   {
-    "tool": "crawl4ai.google.serp.news",
-    "status": 200,
-    "cost_micro": 150
-   },
-   {
-    "tool": "crawl4ai.google.serp.news",
-    "status": 200,
-    "cost_micro": 150
-   },
-   {
-    "tool": "crawl4ai.google.serp.news",
-    "status": 200,
-    "cost_micro": 150
-   },
-   {
-    "tool": "crawl4ai.google.serp.news",
-    "status": 200,
-    "cost_micro": 150
-   },
-   {
-    "tool": "tinyfish.web.search.news",
-    "status": 200,
-    "cost_micro": 0
-   },
-   {
-    "tool": "tinyfish.web.search.news",
-    "status": 200,
-    "cost_micro": 0
-   },
-   {
-    "tool": "tinyfish.web.search.news",
-    "status": 200,
-    "cost_micro": 0
-   },
-   {
-    "tool": "anyapi.x.search.posts",
-    "status": 200,
-    "cost_micro": 540
-   }
-  ]
- },
- {
   "generated_at": "2026-11-01T14:23:30.912478+00:00",
   "level": 4,
   "trend": "flat",
@@ -62893,6 +62835,64 @@
  },
  {
   "generated_at": "2026-12-19T05:14:20.055030+00:00",
+  "level": 2,
+  "trend": "flat",
+  "kept": 91,
+  "new_raw": 0,
+  "treg_cost_micro": 0,
+  "treg_calls": 9,
+  "treg_errors": 9,
+  "model": null,
+  "tools": [
+   {
+    "tool": "crawl4ai.google.serp.news",
+    "status": 402,
+    "cost_micro": 0
+   },
+   {
+    "tool": "crawl4ai.google.serp.news",
+    "status": 402,
+    "cost_micro": 0
+   },
+   {
+    "tool": "crawl4ai.google.serp.news",
+    "status": 402,
+    "cost_micro": 0
+   },
+   {
+    "tool": "crawl4ai.google.serp.news",
+    "status": 402,
+    "cost_micro": 0
+   },
+   {
+    "tool": "crawl4ai.google.serp.news",
+    "status": 402,
+    "cost_micro": 0
+   },
+   {
+    "tool": "tinyfish.web.search.news",
+    "status": 402,
+    "cost_micro": 0
+   },
+   {
+    "tool": "tinyfish.web.search.news",
+    "status": 402,
+    "cost_micro": 0
+   },
+   {
+    "tool": "tinyfish.web.search.news",
+    "status": 402,
+    "cost_micro": 0
+   },
+   {
+    "tool": "anyapi.x.search.posts",
+    "status": 402,
+    "cost_micro": 0
+   }
+  ]
+ },
+ {
+  "generated_at": "2026-12-19T05:39:28.743825+00:00",
   "level": 2,
   "trend": "flat",
   "kept": 91,
